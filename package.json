@@ -1,0 +1,15 @@
+{
+  "name": "lecture-11",
+  "version": "1.0.0",
+  "description": "this is MongoDB database",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "UsmaN",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0",
+    "mongoose": "^8.19.2"
+  }
+}
